@@ -24,7 +24,7 @@ pip install oslo.middleware
 
 ## الكلمات اللي بتضيفها
 
-**90 عنصراً عربياً** (الدوال: 68، الثوابت: 22).
+**69 عنصراً عربياً** (الدوال: 61، الثوابت: 8).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -49,12 +49,6 @@ pip install oslo.middleware
 | `وسلو_ميدليوار_باسيك_اوث_باسيك_اوث_ميدليوار` | `oslo_middleware.basic_auth.BasicAuthMiddleware` | دالة |
 | `وسلو_ميدليوار_باسيك_اوث_باسيك_اوث_ميدليوار_فورمات_استثناء` | `oslo_middleware.basic_auth.BasicAuthMiddleware.format_exception` | دالة |
 | `وسلو_ميدليوار_باسيك_اوث_فاليدات_اوث_ملف` | `oslo_middleware.basic_auth.validate_auth_file` | دالة |
-| `وسلو_ميدليوار_تراسينج_تراسينج_ميدليوار` | `oslo_middleware.tracing.TracingMiddleware` | دالة |
-| `وسلو_ميدليوار_تراسينج_تراسينج_ميدليوار_بروسيس_ريسبونس` | `oslo_middleware.tracing.TracingMiddleware.process_response` | دالة |
-| `وسلو_ميدليوار_تراسينج_تراسينج_ميدليوار_بروسيس_ريكويست` | `oslo_middleware.tracing.TracingMiddleware.process_request` | دالة |
-| `وسلو_ميدليوار_تراسينج_شوتدون_تراسينج` | `oslo_middleware.tracing.shutdown_tracing` | دالة |
-| `وسلو_ميدليوار_تراسينج_ضبط_ديفاولتس` | `oslo_middleware.tracing.set_defaults` | دالة |
-| `وسلو_ميدليوار_تراسينج_ينيت_تراسينج` | `oslo_middleware.tracing.init_tracing` | دالة |
 | `وسلو_ميدليوار_ديبوج_ديبوج` | `oslo_middleware.debug.Debug` | دالة |
 | `وسلو_ميدليوار_ديبوج_ديبوج_برينت_جينيراتور` | `oslo_middleware.debug.Debug.print_generator` | دالة |
 | `وسلو_ميدليوار_ريكويست_يد_ريكويست_يد` | `oslo_middleware.request_id.RequestId` | دالة |
@@ -90,31 +84,16 @@ pip install oslo.middleware
 | `وسلو_ميدليوار_هيلثتشيك_ينابل_حسب_فيليس_ينابل_حسب_فيليس_هيلثتشيك_هيلثتشيك` | `oslo_middleware.healthcheck.enable_by_files.EnableByFilesHealthcheck.healthcheck` | دالة |
 | `وسلو_ميدليوار_وبتس_قائمة_وبتس` | `oslo_middleware.opts.list_opts` | دالة |
 | `وسلو_ميدليوار_وبتس_قائمة_وبتس_باسيك_اوث` | `oslo_middleware.opts.list_opts_basic_auth` | دالة |
-| `وسلو_ميدليوار_وبتس_قائمة_وبتس_تراسينج` | `oslo_middleware.opts.list_opts_tracing` | دالة |
 | `وسلو_ميدليوار_وبتس_قائمة_وبتس_سيزيليميت` | `oslo_middleware.opts.list_opts_sizelimit` | دالة |
 | `وسلو_ميدليوار_وبتس_قائمة_وبتس_كورس` | `oslo_middleware.opts.list_opts_cors` | دالة |
 | `وسلو_ميدليوار_وبتس_قائمة_وبتس_هتب_بروكسي_إلى_وسجي` | `oslo_middleware.opts.list_opts_http_proxy_to_wsgi` | دالة |
 | `وسلو_ميدليوار_وبتس_قائمة_وبتس_هيلثتشيك` | `oslo_middleware.opts.list_opts_healthcheck` | دالة |
 | `وسلو_ميدليوار_يكسيبتيونس_إعداد_ينفاليد` | `oslo_middleware.exceptions.ConfigInvalid` | دالة |
-| `وسلو_ميدليوار_أساس_TYPE_تشيكينج` | `oslo_middleware.base.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_إحصاءات_TYPE_تشيكينج` | `oslo_middleware.stats.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_باسيك_اوث_TYPE_تشيكينج` | `oslo_middleware.basic_auth.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_تراسينج_TYPE_تشيكينج` | `oslo_middleware.tracing.TYPE_CHECKING` | ثابت |
 | `وسلو_ميدليوار_ريكويست_يد_ENV_ريكويست_ID` | `oslo_middleware.request_id.ENV_REQUEST_ID` | ثابت |
 | `وسلو_ميدليوار_ريكويست_يد_HTTP_RESP_هيدير_ريكويست_ID` | `oslo_middleware.request_id.HTTP_RESP_HEADER_REQUEST_ID` | ثابت |
 | `وسلو_ميدليوار_ريكويست_يد_ID_فورمات` | `oslo_middleware.request_id.ID_FORMAT` | ثابت |
-| `وسلو_ميدليوار_ريكويست_يد_TYPE_تشيكينج` | `oslo_middleware.request_id.TYPE_CHECKING` | ثابت |
 | `وسلو_ميدليوار_ريكويست_يد_جلوبال_REQ_ID` | `oslo_middleware.request_id.GLOBAL_REQ_ID` | ثابت |
 | `وسلو_ميدليوار_ريكويست_يد_ينباوند_هيدير` | `oslo_middleware.request_id.INBOUND_HEADER` | ثابت |
-| `وسلو_ميدليوار_سيزيليميت_TYPE_تشيكينج` | `oslo_middleware.sizelimit.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_كورس_TYPE_تشيكينج` | `oslo_middleware.cors.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_كوريلاتيون_يد_TYPE_تشيكينج` | `oslo_middleware.correlation_id.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_هتب_بروكسي_إلى_وسجي_TYPE_تشيكينج` | `oslo_middleware.http_proxy_to_wsgi.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_هيلثتشيك_TYPE_تشيكينج` | `oslo_middleware.healthcheck.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_هيلثتشيك_بلوجينباس_TYPE_تشيكينج` | `oslo_middleware.healthcheck.pluginbase.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_هيلثتشيك_ديسابل_حسب_ملف_TYPE_تشيكينج` | `oslo_middleware.healthcheck.disable_by_file.TYPE_CHECKING` | ثابت |
 | `وسلو_ميدليوار_هيلثتشيك_هيلثتشيك_HTML_ريسبونس_تيمبلات` | `oslo_middleware.healthcheck.Healthcheck.HTML_RESPONSE_TEMPLATE` | ثابت |
 | `وسلو_ميدليوار_هيلثتشيك_هيلثتشيك_PLAIN_ريسبونس_تيمبلات` | `oslo_middleware.healthcheck.Healthcheck.PLAIN_RESPONSE_TEMPLATE` | ثابت |
 | `وسلو_ميدليوار_هيلثتشيك_هيلثتشيك_ناميسباك` | `oslo_middleware.healthcheck.Healthcheck.NAMESPACE` | ثابت |
-| `وسلو_ميدليوار_هيلثتشيك_ينابل_حسب_فيليس_TYPE_تشيكينج` | `oslo_middleware.healthcheck.enable_by_files.TYPE_CHECKING` | ثابت |
-| `وسلو_ميدليوار_وبتس_TYPE_تشيكينج` | `oslo_middleware.opts.TYPE_CHECKING` | ثابت |
